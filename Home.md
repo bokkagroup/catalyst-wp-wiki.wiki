@@ -5,9 +5,6 @@ Here you will find everything you need to know about building WordPress sites us
 ## Table of Contents
 
 * [Introduction](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Introduction)
-
 * Toolbox
-
     * [Atom](#)
-    
     * [Nucleus](#)
