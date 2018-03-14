@@ -1,8 +1,22 @@
 # Introduction
 
-Catalyst WP is an open-source toolbox designed to improve the experience of building custom WordPress websites.
+Catalyst WP is an open-source toolbox designed to improve the experience of building custom WordPress websites. Many WordPress sites get a bad rap for having poorly organized themes with logic scattered across templates and includes, or utilizing bloated and confusing visual editors to create engaging layouts. 
 
-The Catalyst WP toolbox is comprised of 2 main parts:
+Catalyst WP aims to solve this by borrowing upon ideas from MVC frameworks like Rails, while striving to not compromise the default functionality and behavior of WordPress we all know and love.
+
+## Who should use it
+Catalyst WP is designed primarily for custom theme developers who want to deal with less boilerplate, write cleaner, and more organized code, and focus on adding new features to their WordPress sites right away. It's helpful if you have some familiarity with object-oriented PHP concepts. 
+
+## What it isn't
+
+
+### Advanced Custom Fields
+
+While not required, many of the benefits of Atom and Nucleus derive from the plugin [Advanced Custom Fields](https://www.advancedcustomfields.com/). 
+
+---
+
+**The Catalyst WP toolbox is comprised of 2 main parts:**
 
 * **[Atom](https://github.com/bokkagroup/atom)** Parent theme that provides out of the box UI elements, known as organisms, built-in helpers, and more. 
 
