@@ -8,7 +8,7 @@ Catalyst WP aims to solve this by borrowing upon ideas from MVC frameworks like 
 Catalyst WP is designed primarily for custom theme developers who want to deal with less boilerplate, write cleaner, and more organized code, and focus on adding new features to their WordPress sites right away. It's helpful if you have some familiarity with object-oriented PHP concepts. 
 
 ## What it isn't
-
+(Want to have some info on who or types of projects it might not be suited for)
 
 ### Advanced Custom Fields
 
