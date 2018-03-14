@@ -10,11 +10,11 @@ The Catalyst WP toolbox is comprised of 2 main parts:
 
 ### Additional Resources
 
-* **Catalyst WP CLI(https://github.com/bokkagroup/catalyst-wp-cli)** Scaffold and manage MVC classes and VVV environments (Docker WP support coming soon).
+* **[Catalyst WP CLI](https://github.com/bokkagroup/catalyst-wp-cli)** Scaffold and manage MVC classes and VVV environments (Docker WP support coming soon).
 
-* **Catalyst WP Boilerplate(https://github.com/bokkagroup/catalyst-wp-boilerplate)** Project boilerplate for getting a new Catalyst WP WordPress project running in minutes. 
+* **[Catalyst WP Boilerplate](https://github.com/bokkagroup/catalyst-wp-boilerplate)** Project boilerplate for getting a new Catalyst WP WordPress project running in minutes. 
 
-* **Atom Child(https://github.com/bokkagroup/atom-child)** Bare-bones child theme for Atom. 
+* **[Atom Child](https://github.com/bokkagroup/atom-child)** Bare-bones child theme for Atom. 
 
 ## Getting Started
 
