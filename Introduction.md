@@ -29,8 +29,3 @@ While not required, many of the benefits of Atom and Nucleus derive from the plu
 * **[Catalyst WP Boilerplate](https://github.com/bokkagroup/catalyst-wp-boilerplate)** Project boilerplate for getting a new Catalyst WP WordPress project running in minutes. 
 
 * **[Atom Child](https://github.com/bokkagroup/atom-child)** Bare-bones child theme for Atom. 
-
-## Getting Started
-
-#### Creating a new project
-For new projects it is recommended you use the Catalyst WP CLI(https://github.com/bokkagroup/catalyst-wp-cli). 
