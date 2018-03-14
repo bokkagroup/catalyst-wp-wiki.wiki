@@ -1,7 +1,7 @@
 # Welcome to the Catalyst WP Wiki
 
-Catalyst WP is an open-source toolbox designed to improve the experience of building custom WordPress websites.
+Here you will find (hopefully) everything you need to know about building WordPress sites using Catalyst WP.
 
-## Contents
+## Table of Contents
 
 * [Introduction](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Introduction)
