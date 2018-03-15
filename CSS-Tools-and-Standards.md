@@ -19,7 +19,7 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
 
 The Atom theme includes a Gulp styles task for processing and compiling our stylesheets, along with generating sprites and copying font files. You can read more about the Gulp setup and individual tasks [here](#). 
 
-### Included Features
+#### Included Features
 
 * [Normalize.css](https://necolas.github.io/normalize.css/) Reset browser inconsistencies and start with sensible defaults
 * [`box-sizing: border-box`](https://www.paulirish.com/2012/box-sizing-border-box-ftw/)
