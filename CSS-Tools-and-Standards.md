@@ -13,7 +13,7 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
         * Additional plugins
 * [Standards](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#standards)
     * [File structure](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#file-structure)
-    * Best practices
+    * [Best practices](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#best-practices)
 
 ## Tools
 
