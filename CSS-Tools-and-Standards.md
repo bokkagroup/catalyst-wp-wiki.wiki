@@ -187,7 +187,11 @@ While not strictly enforced, following the best practices outlined below will he
         }
     }
     ```
+
+### Add, don't subtract
+
 * In general, a good principle is **add, don't remove styles**. The default/base styles should be the simplest, and additional declarations affecting an element should add to the existing styles rather than undo/reset styles.
+
     **Not so great:**
     ```
     .item {
@@ -203,6 +207,38 @@ While not strictly enforced, following the best practices outlined below will he
     .item { 
         &.has-padding {
             padding: 30px;
+        }
+    }
+    ```
+
+* This also applies to media queries — whenever it makes sense to do so (i.e. when the mobile version requires fewer rules), **structure CSS with mobile-first principles in mind*. Use min-width media queries to add/change styles as the viewport size increases, rather than removing styles as the viewport shrinks.
+
+    **Not so great:**
+    ``
+    .item {
+        background: #333;
+        border: 1px solid #fff;
+        float: left;
+        height: 300px;
+        width: 25%;
+
+        @media (max-width: 767px) {
+            border: 0 none;
+            float: none;
+            width: auto;
+        }
+    }
+    ```
+    **Better:**
+    ```
+    .item {
+        background: #333;
+        height: 300px;
+
+        @media (min-width: 768px) {
+            border: 1px solid #fff;
+            float: left;
+            width: 25%;
         }
     }
     ```
