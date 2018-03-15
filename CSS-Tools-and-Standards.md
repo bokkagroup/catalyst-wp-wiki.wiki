@@ -4,7 +4,7 @@ In the interest of keeping our CSS maintainable and consistent, the [Atom](#) th
 
 In general, we should aim to write CSS that's efficient, readable, and easy for any developer to update without the fear of breaking other parts of the site. Ideally, our linting will enforce as many of these standards as possible, but some are more qualitative and require critical thinking as you're writing your code.
 
-## Contents
+### Contents
 * Tools
     * Normalize.css
     * PostCSS
