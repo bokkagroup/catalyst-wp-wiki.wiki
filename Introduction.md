@@ -1,5 +1,3 @@
-# Introduction
-
 Catalyst WP is an open-source toolbox designed to improve the experience of building custom WordPress websites. Many WordPress sites get a bad rap for having poorly organized themes with logic scattered across templates and includes, or utilizing bloated and confusing visual editors to create engaging layouts. 
 
 Catalyst WP aims to solve this by borrowing upon ideas from MVC frameworks like Rails, while striving to not compromise the default functionality and behavior of WordPress we all know and love.
