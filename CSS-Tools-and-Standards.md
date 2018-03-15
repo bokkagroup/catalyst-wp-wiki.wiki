@@ -12,14 +12,14 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
         * Autoprefixer
         * Additional plugins
 * [Standards](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#standards)
-    * File structure
+    * [File structure](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#file-structure)
     * Best practices
 
 ## Tools
 
 The Atom theme includes a Gulp styles task for processing and compiling our stylesheets, along with generating sprites and copying font files. You can read more about the Gulp setup and individual tasks [here](#). 
 
-#### Included Features
+**Included Features:**
 
 * [Normalize.css](https://necolas.github.io/normalize.css/) Reset browser inconsistencies and start with sensible defaults
 * [`box-sizing: border-box`](https://www.paulirish.com/2012/box-sizing-border-box-ftw/)
@@ -42,9 +42,9 @@ Atom utilizes the [stylelint](https://www.npmjs.com/package/stylelint) package f
 
 ## Standards
 
-#### File Structure
+### File Structure
 
-Pre-processed CSS is located in the `/src/css`. Within that directory you will find the following folder structure, which follows the Atom design principles you will see throughout the theme:
+Pre-processed CSS is located in the `/src/css`. Within that directory you will find the following folder structure, which follows the Atomic design principles you will see throughout the theme:
 
 ```
 atoms/        # Buttons, inputs, form labels, etc.
