@@ -6,6 +6,7 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
 
 ## Contents
 * Tools
+    * Normalize.css
     * PostCSS
         * Lost Grid
         * Autoprefixer
