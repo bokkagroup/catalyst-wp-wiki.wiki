@@ -34,19 +34,19 @@ PostCSS is used for transforming our source styles via plugins. With these plugi
 * [Font Magician](https://github.com/jonathantneal/postcss-font-magician)
 * Plus support for imports, mixins, nested properties, and more
 
-See the [gulp configuration file](https://github.com/bokkagroup/atom/blob/master/gulp/tasks/styles.js) for details
+> See the [gulp configuration file](https://github.com/bokkagroup/atom/blob/master/gulp/tasks/styles.js) for details
 
 ### Lost Grid
 
 Lost Grid, as you might have guessed, is a twelve column grid system built on top of PostCSS allowing you to easily start creating layouts. 
 
-See the [official docs](http://lostgrid.org/docs.html) for more information. 
+> See the [official docs](http://lostgrid.org/docs.html) for more information. 
 
 ### Linting
 
 Atom utilizes the [stylelint](https://www.npmjs.com/package/stylelint) package for linting and reporting, implemented as a postcss plugin inside of the Gulp styles task. 
 
-For configuration options see the `.stylelintrc` file located in the root of the Atom theme. 
+> For configuration options see the `.stylelintrc` file located in the root of the Atom theme. 
 
 ## Mixins
 
