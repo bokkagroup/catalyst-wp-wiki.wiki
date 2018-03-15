@@ -4,7 +4,6 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
 
 ### Contents
 * [Tools](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#tools)
-    * Normalize.css
     * PostCSS
         * Lost Grid
         * Autoprefixer
