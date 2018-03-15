@@ -211,10 +211,10 @@ While not strictly enforced, following the best practices outlined below will he
     }
     ```
 
-* This also applies to media queries — whenever it makes sense to do so (i.e. when the mobile version requires fewer rules), **structure CSS with mobile-first principles in mind*. Use min-width media queries to add/change styles as the viewport size increases, rather than removing styles as the viewport shrinks.
+* This also applies to media queries — whenever it makes sense to do so (i.e. when the mobile version requires fewer rules), **structure CSS with mobile-first principles in mind**. Use min-width media queries to add/change styles as the viewport size increases, rather than removing styles as the viewport shrinks.
 
     **Not so great:**
-    ``
+    ```
     .item {
         background: #333;
         border: 1px solid #fff;
