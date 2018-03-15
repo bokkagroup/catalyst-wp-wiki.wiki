@@ -28,17 +28,21 @@ The Atom theme includes a Gulp `styles` task for processing and compiling our st
 
 PostCSS is used for transforming our source styles via plugins. With these plugins we can use features such as variables, mixins, nested rules, imports, and more. If you've ever used Sass or Less it should be familiar to you.
 
-[autoprefixer]
+**Included plugins:**
 
-[lost grid]
-
-[mixins]
+* [Autoprefixer]()
+* [Lost Grid]()
+* [stylelint]() Continue reading for more details
 
 #### Linting
 
 Atom utilizes the [stylelint](https://www.npmjs.com/package/stylelint) package for linting and reporting, implemented as a postcss plugin inside of the Gulp styles task. 
 
 **Note:** For configuration options see the `.stylelintrc` file located in the root of the Atom theme. 
+
+### Mixins
+
+Explain responsive mixins, other useful functions for columns, etc.
 
 ## Standards
 
