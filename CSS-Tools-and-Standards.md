@@ -22,7 +22,7 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
 
 ### Gulp task
 
-The Atom theme includes a Gulp `styles` task for processing and compiling our stylesheets, along with generating sprites and copying font files, among other things. You can read more about the Gulp setup and individual tasks [here](#). 
+The Atom theme includes a Gulp `styles` task for linting, processing, and compiling our stylesheets, along with generating sprites and copying font files, among other things. You can read more about the Gulp setup and individual tasks [here](#). 
 
 ### PostCSS
 
