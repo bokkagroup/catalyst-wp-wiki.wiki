@@ -51,6 +51,10 @@ main.css      # Entry point for all CSS, should contain only @import statements
 
 #### Linting
 
+Atom utilizes the [stylelint](https://www.npmjs.com/package/stylelint) package for linting and reporting, implemented as a postcss plugin inside of the Gulp styles task. 
+
+**Note:** For configuration options see the `.stylelintrc` file located in the root of the Atom theme. 
+
 ### Best Practices
 
 [media queries and breakpoints]
