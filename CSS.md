@@ -4,9 +4,21 @@
 
 ## Tools
 
-### 
+[normalize]
+
+[media queries and breakpoints]
+
+### PostCSS
+
+[autoprefixer]
+
+[lost grid]
+
+[mixins]
 
 ## Standards
+
+[file structure]
 
 [linting]
 
