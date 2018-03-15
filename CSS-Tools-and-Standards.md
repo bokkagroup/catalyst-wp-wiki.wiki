@@ -51,6 +51,10 @@ For configuration options see the `.stylelintrc` file located in the root of the
 
 Explain responsive mixins, other useful functions for columns, etc.
 
+## Mobile-first media queries
+
+[mobile-first media queries and breakpoints]
+
 # Standards
 
 ## File Structure
@@ -86,11 +90,13 @@ main.css     # Entry point for all CSS, should contain only @import statements
 
 ## Best Practices
 
+While not strictly enforced, following the best practices outlined below will help you write more organized and efficient CSS that's easier to maintain. 
+
 ### General
 
 * **Put a blank line between rules** and **alphabetize all declarations** for consistency.
 * **Use lowercase and separate words with hyphens** when naming selectors. Avoid camelcase and underscores.
-* When grouping selectors, put each on its own line. Example:
+* When grouping selectors, put each on its own line.
     ```
     .like,
     .this {
@@ -101,5 +107,53 @@ main.css     # Entry point for all CSS, should contain only @import statements
         color: $green;
     }
     ```
+* Don't use tag selectors to qualify classes.
+    ```
+    h1.do-not-do-this {
+        font-size: 4rem;
+    }
 
-[media queries and breakpoints]
+    .this-is-ok {
+        font-size: 4rem;
+    }
+    ```
+* **Don't apply `margin-bottom` to organisms by default.** This tends to cause issues down the line as we reuse organisms in different configurations. For example, while it work to have a bottom margin for a brand window on the homepage, we might want to use that same brand window on another page where it's followed by a different organism that has a colored background, and the bottom margin will result in an undesired gap.
+
+### Nesting
+
+* Ideally, **don't nest blocks of CSS longer than ~50 lines**. It gets confusing when it doesn't fit on one screen and you can't see the parent selector without scrolling. Sometimes it can't be avoided (especially when media queries are involved), but we should think about whether something really needs to be nested, or if there's a cleaner/less specific way to accomplish it.
+* As a general rule, **don't nest beyond 4 levels deep**.
+* Nest @media mixins directly under the element they affect whenever possible. This provides better context and makes it easier how the styles within the media query relate to the element's original styles.
+
+    **Not so great:**
+    ```
+.item {
+    background: $gray;
+    padding: 2rem;
+
+    .title {
+        border-bottom: 1px solid $gray;
+        font-size: 2rem;
+    }
+
+    .body {
+        margin: 2rem 0 0;
+    }
+
+    @mixin tablet {
+        float: left;
+        padding: 3rem;
+        width: 25%;
+
+        .title {
+            font-size: 3rem;
+        }
+    }
+
+    @mixin desktop {
+        .title {
+            font-size: 3.3rem;
+        }
+    }
+}
+    ```
