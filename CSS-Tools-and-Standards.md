@@ -17,13 +17,23 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
 
 ## Tools
 
+The Atom theme includes a Gulp styles task for processing and compiling our stylesheets, along with generating sprites and copying font files. You can read more about the Gulp setup and individual tasks [here](#). 
+
 ### PostCSS
+
+PostCSS is used for transforming our source styles via plugins. With these plugins we can use features such as variables, mixins, nested rules, imports, and more. If you've ever used Sass or Less it should be familiar to you.
 
 [autoprefixer]
 
 [lost grid]
 
 [mixins]
+
+#### Linting
+
+Atom utilizes the [stylelint](https://www.npmjs.com/package/stylelint) package for linting and reporting, implemented as a postcss plugin inside of the Gulp styles task. 
+
+**Note:** For configuration options see the `.stylelintrc` file located in the root of the Atom theme. 
 
 ## Standards
 
@@ -40,12 +50,6 @@ vendor/       # Misc 3rd party styles not available from npm
 admin.css     # Styles for the WP admin
 main.css      # Entry point for all CSS, should contain only @import statements
 ```
-
-#### Linting
-
-Atom utilizes the [stylelint](https://www.npmjs.com/package/stylelint) package for linting and reporting, implemented as a postcss plugin inside of the Gulp styles task. 
-
-**Note:** For configuration options see the `.stylelintrc` file located in the root of the Atom theme. 
 
 ### Best Practices
 
