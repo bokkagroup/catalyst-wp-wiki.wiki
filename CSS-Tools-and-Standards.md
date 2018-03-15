@@ -13,7 +13,7 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
     * [File structure](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#file-structure)
     * [Best practices](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#best-practices)
 
-# Tools
+## Tools
 
 The Atom theme includes a Gulp `styles` task for processing and compiling our stylesheets, along with generating sprites and copying font files. You can read more about the Gulp setup and individual tasks [here](#). 
 
@@ -38,7 +38,7 @@ Atom utilizes the [stylelint](https://www.npmjs.com/package/stylelint) package f
 
 **Note:** For configuration options see the `.stylelintrc` file located in the root of the Atom theme. 
 
-# Standards
+## Standards
 
 ### File Structure
 
