@@ -4,22 +4,22 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
 
 ### Contents
 * [Tools](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#tools)
-    * [Gulp task](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#gulp-task)
     * [PostCSS](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#postcss)
+    * [Mixins](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#mixins)
 * [Standards](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#standards)
     * [File structure](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#file-structure)
     * [Best practices](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#best-practices)
 
 # Tools
 
+### Gulp
+
+The Atom theme includes a Gulp `css` task for linting, processing, and compiling our stylesheets, along with generating sprites and copying font files, among other things. You can read more about the Gulp setup and individual tasks [here](#). 
+
 **Included Features:**
 
 * [Normalize.css](https://necolas.github.io/normalize.css/) Reset browser inconsistencies and start with sensible defaults
 * [`box-sizing: border-box`](https://www.paulirish.com/2012/box-sizing-border-box-ftw/)
-
-### Gulp task
-
-The Atom theme includes a Gulp `css` task for linting, processing, and compiling our stylesheets, along with generating sprites and copying font files, among other things. You can read more about the Gulp setup and individual tasks [here](#). 
 
 ## PostCSS
 
@@ -33,13 +33,19 @@ PostCSS is used for transforming our source styles via plugins. With these plugi
 * [Font Magician](https://github.com/jonathantneal/postcss-font-magician)
 * Plus support for imports, mixins, nested properties, and more
 
-> Check out the [gulp configuration file](https://github.com/bokkagroup/atom/blob/master/gulp/tasks/styles.js) for details
+See the [gulp configuration file](https://github.com/bokkagroup/atom/blob/master/gulp/tasks/styles.js) for details
+
+### Lost Grid
+
+Lost Grid, as you might have guessed, is a twelve column grid system built on top of PostCSS allowing you to easily start creating layouts. 
+
+See the [official docs](http://lostgrid.org/docs.html) for more information. 
 
 ### Linting
 
 Atom utilizes the [stylelint](https://www.npmjs.com/package/stylelint) package for linting and reporting, implemented as a postcss plugin inside of the Gulp styles task. 
 
-**Note:** For configuration options see the `.stylelintrc` file located in the root of the Atom theme. 
+For configuration options see the `.stylelintrc` file located in the root of the Atom theme. 
 
 ## Mixins
 
@@ -80,6 +86,20 @@ main.css     # Entry point for all CSS, should contain only @import statements
 
 ## Best Practices
 
-[media queries and breakpoints]
+### General
 
-[examples]
+* **Put a blank line between rules** and **alphabetize all declarations** for consistency.
+* **Use lowercase and separate words with hyphens** when naming selectors. Avoid camelcase and underscores.
+* When grouping selectors, put each on its own line. Example:
+    ```
+    .like,
+    .this {
+        color: $green;
+    }
+
+    .not, .so-great {
+        color: $green;
+    }
+    ```
+
+[media queries and breakpoints]
