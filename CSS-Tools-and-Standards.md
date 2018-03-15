@@ -1,6 +1,6 @@
 # CSS
 
-[Overall philosophy and approach]
+In the interest of keeping our CSS maintainable and consistent, the [Atom](#) theme includes the Gulp task runner to support modern tooling and best practices. In general, we should aim to write CSS that's efficient, readable, and easy for any developer to update without the fear of breaking other parts of the site. Ideally, our linting will enforce as many of these standards as possible, but some are more qualitative and require critical thinking as you're writing your code.
 
 ## Tools
 
@@ -20,16 +20,16 @@
 
 #### File Structure
 
-Pre-processed CSS is located in the `/src/css`. Within that directory you will find the following folder structure:
+Pre-processed CSS is located in the `/src/css`. Within that directory you will find the following folder structure, which follows the Atom design principles you will see throughout the theme:
 
 ```
-atoms/
-base/
-molecules/
-organisms/
-vendor/
-admin.css
-main.css
+atoms/        # Buttons, inputs, form labels, etc.
+base/         # Global styles and utilities, e.g. mixins, type, etc.
+molecules/    # 
+organisms/    # 
+vendor/       # Misc 3rd party styles not available from npm
+admin.css     # Styles for the WP admin
+main.css      # Entry point for all CSS, should contain only @import statements
 ```
 
 #### Linting
