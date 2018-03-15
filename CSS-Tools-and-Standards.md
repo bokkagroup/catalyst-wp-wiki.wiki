@@ -4,9 +4,8 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
 
 ### Contents
 * [Tools](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#tools)
-    * [Gulp task](#)
-    * [PostCSS](#)
-        * [Plugins](#)
+    * [Gulp task](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#gulp-task)
+    * [PostCSS](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#postcss)
 * [Standards](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#standards)
     * [File structure](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#file-structure)
     * [Best practices](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#best-practices)
@@ -18,11 +17,11 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
 * [Normalize.css](https://necolas.github.io/normalize.css/) Reset browser inconsistencies and start with sensible defaults
 * [`box-sizing: border-box`](https://www.paulirish.com/2012/box-sizing-border-box-ftw/)
 
-## Gulp task
+### Gulp task
 
 The Atom theme includes a Gulp `css` task for linting, processing, and compiling our stylesheets, along with generating sprites and copying font files, among other things. You can read more about the Gulp setup and individual tasks [here](#). 
 
-### PostCSS
+## PostCSS
 
 PostCSS is used for transforming our source styles via plugins. With these plugins we can use features such as variables, mixins, nested rules, imports, and more. If you've ever used Sass or Less it should be familiar to you.
 
@@ -36,13 +35,13 @@ PostCSS is used for transforming our source styles via plugins. With these plugi
 
 > Check out the [gulp configuration file](https://github.com/bokkagroup/atom/blob/master/gulp/tasks/styles.js) for details
 
-#### Linting
+### Linting
 
 Atom utilizes the [stylelint](https://www.npmjs.com/package/stylelint) package for linting and reporting, implemented as a postcss plugin inside of the Gulp styles task. 
 
 **Note:** For configuration options see the `.stylelintrc` file located in the root of the Atom theme. 
 
-### Mixins
+## Mixins
 
 Explain responsive mixins, other useful functions for columns, etc.
 
