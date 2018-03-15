@@ -22,6 +22,6 @@
 
 [linting]
 
-## Best Practices
+### Best Practices
 
 [examples]
