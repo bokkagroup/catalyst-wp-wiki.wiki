@@ -5,24 +5,22 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
 ### Contents
 * [Tools](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#tools)
     * [Gulp task](#)
-    * PostCSS
-        * Lost Grid
-        * Autoprefixer
-        * Additional plugins
+    * [PostCSS](#)
+        * [Plugins](#)
 * [Standards](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#standards)
     * [File structure](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#file-structure)
     * [Best practices](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#best-practices)
 
-## Tools
+# Tools
 
 **Included Features:**
 
 * [Normalize.css](https://necolas.github.io/normalize.css/) Reset browser inconsistencies and start with sensible defaults
 * [`box-sizing: border-box`](https://www.paulirish.com/2012/box-sizing-border-box-ftw/)
 
-### Gulp task
+## Gulp task
 
-The Atom theme includes a Gulp `styles` task for linting, processing, and compiling our stylesheets, along with generating sprites and copying font files, among other things. You can read more about the Gulp setup and individual tasks [here](#). 
+The Atom theme includes a Gulp `css` task for linting, processing, and compiling our stylesheets, along with generating sprites and copying font files, among other things. You can read more about the Gulp setup and individual tasks [here](#). 
 
 ### PostCSS
 
@@ -30,9 +28,13 @@ PostCSS is used for transforming our source styles via plugins. With these plugi
 
 **Included plugins:**
 
-* [Autoprefixer]()
-* [Lost Grid]()
-* [stylelint]() Continue reading for more details
+* [Autoprefixer](https://github.com/postcss/autoprefixer)
+* [Lost Grid](http://lostgrid.org/)
+* [stylelint](https://github.com/stylelint/stylelint)
+* [Font Magician](https://github.com/jonathantneal/postcss-font-magician)
+* Plus support for imports, mixins, nested properties, and more
+
+> Check out the [gulp configuration file](https://github.com/bokkagroup/atom/blob/master/gulp/tasks/styles.js) for details
 
 #### Linting
 
@@ -44,9 +46,9 @@ Atom utilizes the [stylelint](https://www.npmjs.com/package/stylelint) package f
 
 Explain responsive mixins, other useful functions for columns, etc.
 
-## Standards
+# Standards
 
-### File Structure
+## File Structure
 
 Pre-processed CSS is located at `/src/css`. Within that directory you will find the following folder and file structure, which follows the Atomic design principles you will see throughout the theme. 
 
@@ -77,7 +79,7 @@ admin.css    # Styles for the WordPress admin interface
 main.css     # Entry point for all CSS, should contain only @import statements
 ```
 
-### Best Practices
+## Best Practices
 
 [media queries and breakpoints]
 
