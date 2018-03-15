@@ -1,5 +1,3 @@
-# CSS
-
 In the interest of keeping our CSS maintainable and consistent, the [Atom](#) theme includes the Gulp task runner to support modern tooling, and is built with the following best practices in mind. Additionally the entire Catalyst WP toolbox follows Atomic Design principles, which you can read more about [here](#). 
 
 In general, we should aim to write CSS that's efficient, readable, and easy for any developer to update without the fear of breaking other parts of the site. Ideally, our linting will enforce as many of these standards as possible, but some are more qualitative and require critical thinking as you're writing your code.
@@ -15,9 +13,9 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
     * [File structure](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#file-structure)
     * [Best practices](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#best-practices)
 
-## Tools
+# Tools
 
-The Atom theme includes a Gulp styles task for processing and compiling our stylesheets, along with generating sprites and copying font files. You can read more about the Gulp setup and individual tasks [here](#). 
+The Atom theme includes a Gulp `styles` task for processing and compiling our stylesheets, along with generating sprites and copying font files. You can read more about the Gulp setup and individual tasks [here](#). 
 
 **Included Features:**
 
@@ -40,20 +38,37 @@ Atom utilizes the [stylelint](https://www.npmjs.com/package/stylelint) package f
 
 **Note:** For configuration options see the `.stylelintrc` file located in the root of the Atom theme. 
 
-## Standards
+# Standards
 
 ### File Structure
 
-Pre-processed CSS is located in the `/src/css`. Within that directory you will find the following folder structure, which follows the Atomic design principles you will see throughout the theme:
+Pre-processed CSS is located at `/src/css`. Within that directory you will find the following folder and file structure, which follows the Atomic design principles you will see throughout the theme. 
 
 ```
-atoms/        # Buttons, inputs, form labels, etc.
-base/         # Global styles and utilities, e.g. mixins, type, etc.
-molecules/    # 
-organisms/    # 
-vendor/       # Misc 3rd party styles not available from npm
-admin.css     # Styles for the WP admin
-main.css      # Entry point for all CSS, should contain only @import statements
+atoms/
+|- buttons.css
+|- text.css
+   ...
+base/
+|- forms.css
+|- global.css
+|- mixins.css
+|- variables.css
+   ...
+molecules/
+|- photo-gallery.css
+|- slide.css
+   ...
+organisms/
+|- accordion.css
+|- basic-content-block.css
+|- brand-window.css
+   ...
+vendor/
+|- jquery.fancybox.css
+   ...
+admin.css    # Styles for the WordPress admin interface
+main.css     # Entry point for all CSS, should contain only @import statements
 ```
 
 ### Best Practices
