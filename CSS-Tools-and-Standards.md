@@ -4,9 +4,13 @@ In the interest of keeping our CSS maintainable and consistent, the [Atom](#) th
 
 ## Tools
 
-[normalize]
+**Features:**
 
-[media queries and breakpoints]
+* [Normalize.css](https://necolas.github.io/normalize.css/) 
+
+* PostCSS
+
+* Linting
 
 ### PostCSS
 
@@ -35,5 +39,7 @@ main.css      # Entry point for all CSS, should contain only @import statements
 #### Linting
 
 ### Best Practices
+
+[media queries and breakpoints]
 
 [examples]
