@@ -6,7 +6,6 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
 * [Tools](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#tools)
     * [PostCSS](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#postcss)
     * [Mixins](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#mixins)
-    * [Mobile-first media queries](#)
 * [Standards](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#standards)
     * [File structure](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#file-structure)
     * [Best practices](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#best-practices)
@@ -69,9 +68,9 @@ To use this mixin within your CSS, simply pass the variable name to the `@mixin`
 }
 ```
 
-## Mobile-first media queries
+### Mobile-first media queries
 
-[mobile-first media queries and breakpoints]
+As mentioned above all responsive breakpoints take a mobile-first approach by using `min-width`. This means we start with mobile styles, and as the screen gets bigger we add new styles to accommodate. See our [best practices](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#add-dont-subtract) below for more information.
 
 # Standards
 
