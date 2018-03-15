@@ -18,9 +18,21 @@
 
 ## Standards
 
-[file structure]
+#### File Structure
 
-[linting]
+Pre-processed CSS is located in the `/src/css`. Within that directory you will find the following folder structure:
+
+```
+atoms/
+base/
+molecules/
+organisms/
+vendor/
+admin.css
+main.css
+```
+
+#### Linting
 
 ### Best Practices
 
