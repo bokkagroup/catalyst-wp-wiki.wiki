@@ -23,7 +23,7 @@ The Atom theme includes a Gulp `css` task for linting, processing, and compiling
 
 ## PostCSS
 
-PostCSS is used for transforming our source styles via plugins. With these plugins we can use features such as variables, mixins, nested rules, imports, and more. If you've ever used Sass or Less it should be familiar to you.
+[PostCSS](https://github.com/postcss/postcss) is used for transforming our source styles via plugins. With these plugins we can use features such as variables, mixins, nested rules, imports, and more. If you've ever used Sass or Less it should be familiar to you.
 
 **Included plugins:**
 
