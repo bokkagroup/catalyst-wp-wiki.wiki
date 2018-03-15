@@ -127,33 +127,86 @@ While not strictly enforced, following the best practices outlined below will he
 
     **Not so great:**
     ```
-.item {
-    background: $gray;
-    padding: 2rem;
-
-    .title {
-        border-bottom: 1px solid $gray;
-        font-size: 2rem;
-    }
-
-    .body {
-        margin: 2rem 0 0;
-    }
-
-    @mixin tablet {
-        float: left;
-        padding: 3rem;
-        width: 25%;
+    .item {
+        background: $gray;
+        padding: 2rem;
 
         .title {
-            font-size: 3rem;
+            border-bottom: 1px solid $gray;
+            font-size: 2rem;
         }
-    }
 
-    @mixin desktop {
-        .title {
-            font-size: 3.3rem;
+        .body {
+            margin: 2rem 0 0;
+        }
+
+        @mixin tablet {
+            float: left;
+            padding: 3rem;
+            width: 25%;
+
+            .title {
+                font-size: 3rem;
+            }
+        }
+
+        @mixin desktop {
+            .title {
+                font-size: 3.3rem;
+            }
         }
     }
-}
     ```
+    **Better:**
+    ```
+    .item {
+        background: $gray;
+        padding: 2rem;
+
+        @mixin tablet {
+            float: left;
+            padding: 3rem;
+            width: 25%;
+        }
+
+        .title {
+            border-bottom: 1px solid $gray;
+            font-size: 2rem;
+
+            @mixin tablet {
+                font-size: 3rem;
+            }
+
+            @mixin desktop {
+                font-size: 3.3rem;
+            }
+        }
+
+        .body {
+            margin: 2rem 0 0;
+        }
+    }
+    ```
+* In general, a good principle is **add, don't remove styles**. The default/base styles should be the simplest, and additional declarations affecting an element should add to the existing styles rather than undo/reset styles.
+    **Not so great:**
+    ```
+    .item {
+        padding: 30px;
+
+        &.remove-padding {
+            padding: 0;
+        }
+    }
+    ```
+    **Better:**
+    ```
+    .item { 
+        &.has-padding {
+            padding: 30px;
+        }
+    }
+    ```
+
+### Variables
+
+### Typography
