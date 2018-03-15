@@ -4,6 +4,7 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
 
 ### Contents
 * [Tools](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards#tools)
+    * [Gulp task](#)
     * PostCSS
         * Lost Grid
         * Autoprefixer
@@ -14,12 +15,14 @@ In general, we should aim to write CSS that's efficient, readable, and easy for 
 
 ## Tools
 
-The Atom theme includes a Gulp `styles` task for processing and compiling our stylesheets, along with generating sprites and copying font files. You can read more about the Gulp setup and individual tasks [here](#). 
-
 **Included Features:**
 
 * [Normalize.css](https://necolas.github.io/normalize.css/) Reset browser inconsistencies and start with sensible defaults
 * [`box-sizing: border-box`](https://www.paulirish.com/2012/box-sizing-border-box-ftw/)
+
+### Gulp task
+
+The Atom theme includes a Gulp `styles` task for processing and compiling our stylesheets, along with generating sprites and copying font files, among other things. You can read more about the Gulp setup and individual tasks [here](#). 
 
 ### PostCSS
 
