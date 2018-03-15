@@ -50,7 +50,24 @@ For configuration options see the `.stylelintrc` file located in the root of the
 
 ## Mixins
 
-Explain responsive mixins, other useful functions for columns, etc.
+A variety of mixins are provided to help with creating columns and layouts, media queries, and more. The most useful of these are the breakpoint mixins for creating mobile-first, responsive styles. 
+
+The 3 main, default breakpoints are: 
+* 740px, `tablet`
+* 960px, `desktop`
+* 1160px, `desktop-large`
+
+To use this mixin within your CSS, simply pass the variable name to the `@mixin` function:
+
+```
+.text {
+    padding: 0 3rem;
+
+    @mixin tablet {
+        padding: 0 4.5rem;
+    }
+}
+```
 
 ## Mobile-first media queries
 
@@ -246,18 +263,13 @@ While not strictly enforced, following the best practices outlined below will he
 
 ### Selectors and specificity
 * When modifying an existing element for a specific use, try to use specific class names. For example, instead of `.button.blue` use `.button.button-blue`
-* **Avoid overly specific selectors**, as they make it harder to reuse or override styles. The following selectors are too reliant on their context within the HTML structure and overly powerful. As a general rule, selectors should be specific enough to prevent styles from affecting unintended elements, and no more specific than that.
-    ```
-    .section.accordion .item .body h4
-    .section.location-listings .item .contact-info .icon
-    ```
+* **Avoid overly specific selectors**, as they make it harder to reuse or override styles. As a general rule, selectors should be specific enough to prevent styles from affecting unintended elements, and no more specific than that.
 * **Avoid repeating styles whenever possible**. In the following example, the two selectors have very similar styles, but are too specific to be reused, so several lines of CSS are repeated. A better solution would be to create a class (e.g. .button) that can be used more widely and modified for specific variations if needed.
-* Use classes, not IDs, for CSS selectors.
-* Don't use `!important` unless absolutely necessary.
+* **Use classes, not IDs, for CSS selectors**.
+* **Don't use `!important`** unless absolutely necessary.
 
 ### Typography
-* **Font-size**: Use rem and/or em for font sizes whenever possible. Avoid using px for font-size.
-* By setting `html: font-size: 62.5%;` and `body: font-size: 100%;` **1rem** will equal **10px** on default browser settings, enabling us to use rem for sizing without needing to do any special calculations.
+* **Font-size**: Use rem and/or em for font sizes whenever possible. Avoid using px for font-size. By setting `html: font-size: 62.5%;` and `body: font-size: 100%;` **1rem** will equal **10px** on default browser settings, enabling us to use rem for sizing without needing to do any special calculations.
 * **Line-height**: In most cases, units should not be used, just a number. For example, use  `line-height: 1.4` instead of `line-height: 1.4em`. [Reference](http://tzi.fr/css/line-height-units)
 * Use variables for font names (ideally this should be a complete font stack – e.g. `$serif: 'Merriweather', Georgia, 'Times New Roman', serif`)
 * Establish base styles for body content (paragraphs, lists, etc.) so we don't have to repeat those styles for individual organisms.
