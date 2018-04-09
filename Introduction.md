@@ -3,10 +3,12 @@ Catalyst WP is an open-source toolbox designed to improve the experience of buil
 Catalyst WP aims to solve this by borrowing upon ideas from MVC frameworks like Rails, while striving to not compromise the default functionality and behavior of WordPress we all know and love.
 
 ### Who should use it
-Catalyst WP is designed primarily for custom theme developers who want to deal with less boilerplate, write cleaner, and more organized code, and focus on adding new features to their WordPress sites right away. It's helpful if you have some familiarity with object-oriented PHP concepts. 
+Catalyst WP is designed primarily for custom theme developers who want to deal with less boilerplate, write cleaner and more organized code, and focus on adding new features to their WordPress sites right away. While you certainly could use these tools to build a simple blog, the real power comes when utilizing WordPress as a CMS. 
+
+It's also helpful if you have some familiarity with object-oriented PHP concepts, although it's not entirely necessary.
 
 ### What it isn't
-(Want to have some info on who or types of projects it might not be suited for)
+Atom isn't a starter theme that you can activate to have a polished, user-ready website. While some base styles are provided, it is essentially a foundation for you to begin adding features and your own custom styles to. Atom doesn't utilize the WordPress Customizer, or complex settings pages, to define your look and feel – this is all done through the child theme. 
 
 ### Advanced Custom Fields
 
