@@ -8,7 +8,7 @@ Catalyst WP is designed primarily for custom theme developers who want to deal w
 It's also helpful if you have some familiarity with object-oriented PHP concepts, although it's not entirely necessary.
 
 ### What it isn't
-Atom isn't a starter theme that you can activate to have a polished, user-ready website. While some base styles are provided, it is essentially a foundation for you to begin adding features and your own custom styles to. Atom doesn't utilize the WordPress Customizer, or complex settings pages, to define your look and feel – this is all done through the child theme. 
+Atom isn't a starter theme that you can activate to have a polished, user-ready website. While some base styles are provided, it is essentially a foundation for you to begin adding features and your own custom styles to. Atom doesn't utilize the WordPress Customizer, or complex settings pages, to define your look and feel. 
 
 ### Advanced Custom Fields
 
