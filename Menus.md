@@ -1,0 +1,38 @@
+The [Atom](#) theme comes with 3 default menus registered, _Primary Nav_, _Auxiliary Nav_, and _Footer Nav_. The settings for these are located in `config/navigation.php`. Additionally [Nucleus](#) provides a base class for accessing and editing menus within our theme.
+
+## Usage
+
+The default header model at `models/Header.php` makes use of the menu class and retrieves an instance of the "primary" menu. The only argument it takes is a string specifying the name of the menu as it appears under _Appearance > Menus_. 
+
+```
+$this->menu = new Menu('Primary');
+```
+
+We can then use the menu within our template as follows. You can see this example from `templates/molecules/menu.handlebars`:
+
+```
+{{#if menu}}
+    {{#with menu}}
+    <div class="menu molecule">
+        <div class="nav">
+            <ul>
+                {{#each links}}
+                <li>
+                    {{> atoms/menu-item}}
+                    {{#if parent}}
+                    <ul class="submenu">
+                        {{#each child_menu}}
+                        <li>
+                            {{> atoms/menu-item}}
+                        </li>
+                        {{/each}}
+                    </ul>
+                    {{/if}}
+                </li>
+                {{/each}}
+            </ul>
+        </div>
+    </div>
+    {{/with}}
+{{/if}}
+```
