@@ -49,9 +49,11 @@ We can then use the menu within our template as follows. You can see this exampl
 {{/if}}
 ```
 
+> Note: Currently the Menu class does not retain custom CSS classes added to menu items from the admin.
+
 ### Modifying menu data
 
-The `Menu` class provides an `updateMenuItems` method that allows us to iterate over all items in a menu using a callback function and avoid the using a custom [walker](https://codex.wordpress.org/Class_Reference/Walker).
+The `Menu` class provides an `updateMenuItems` method that allows us to iterate over all items in a menu using a callback function and avoid using a custom [walker](https://codex.wordpress.org/Class_Reference/Walker).
 
 ```
 $this->menu->updateMenuItems(function($value, $key) {
