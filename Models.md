@@ -1,14 +1,70 @@
 [Nucleus](#) provides an [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) type approach to development and models allow us to organize data and logic in a single location. 
 
-If you've installed using the Catalyst WP CLI, or Composer, than Nucleus will autoload all models from the Atom parent, and any child, themes. 
+If you've installed using the Catalyst WP CLI, or Composer, than Nucleus will autoload all models from the Atom parent, and any child, themes `models/` directory. 
 
 ## Features
 
 ### ACF Fields
 
+## Creating a model
+
+To create a new model called `Book` in a child theme: 
+
+```
+<?php
+
+namespace CatalystWP\AtomChild\models;
+
+class Book extends \CatalystWP\Nucleus\Model
+{
+    public function initialize($data = array())
+    {
+        // Add or update model data before being rendered
+    }
+}
+```
+
 ## Single Models
 
 ## Collections
+
+Looking at the previous book example, if we wanted to create a new post type for books we would add the public property `$resource` to the model: 
+
+```
+<?php
+
+namespace CatalystWP\AtomChild\models;
+
+class Book extends \CatalystWP\Nucleus\Model
+{
+    public static $resource = array(
+        'labels' => array(),
+        'options' => array(
+            'supports' => array('title', 'editor'),
+            'menu_icon' => 'dashicons-book-alt',
+            'rewrite' => array(
+                'slug' => 'books'
+            )
+    ));
+
+    public static $allowed = array(
+        'ID',
+        'post_title'
+    );
+
+    public function initialize($data = array())
+    {
+    }
+}
+```
+
+### Resource options
+
+`labels`
+
+`options`
+
+`queryArgs`
 
 ## Nucleus Base Models
 
@@ -21,3 +77,5 @@ If you've installed using the Catalyst WP CLI, or Composer, than Nucleus will au
 ### Header
 
 ### Footer
+
+## Examples
