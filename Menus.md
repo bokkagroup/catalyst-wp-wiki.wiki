@@ -8,7 +8,7 @@ The [Atom](#) theme comes with 3 default menus registered, _Primary Nav_, _Auxil
 
 This class creates a new `Menu` object with 2 properties:
 
-* `links` An array of link data with nested child menus. The key value for each item in the array is that menu items nav_menu_item post ID, which we can use to access additional information about that item.
+* `links` An array of link data with nested child menus. The key value for each item in the array is that item's nav_menu_item post ID, which we can use to access additional information about that item.
 
 * `wp_menu` The original WP_Term object
 
