@@ -65,9 +65,15 @@ We can then use the menu within our template as follows. You can see this exampl
 {{/if}}
 ```
 
+Each individual menu item is considered an atom, found in `templates/atoms/menu-item.handlebars`: 
+
+```
+<a href="{{link}}" title="{{title}}" class="{{#if parent}}has-submenu{{/if}}">{{title}}</a>
+```
+
 ### Modifying menu data
 
-The `Menu` class provides an `updateMenuItems` method that allows us to iterate over all items in a menu using a callback function and avoid using a custom [walker](https://codex.wordpress.org/Class_Reference/Walker).
+The `Menu` class provides an `updateMenuItems` method that allows us to iterate over all items in a menu and add or modify data using a callback function instead of a custom [walker](https://codex.wordpress.org/Class_Reference/Walker).
 
 ```
 $this->menu->updateMenuItems(function($value, $key) {
