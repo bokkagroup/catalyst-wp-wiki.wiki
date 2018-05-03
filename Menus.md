@@ -1,4 +1,4 @@
-Catalyst WP provides an easy to use interface for creating, editing, and using WordPress menus within our theme by building upon the default menu abilities. 
+Catalyst WP provides an easy to use interface for creating, editing, and using WordPress menus within our theme by building upon the default menu capabilities. 
 
 The [Atom](#) theme comes with 3 default menus registered, _Primary Nav_, _Auxiliary Nav_, and _Footer Nav_. The settings for these are located in `config/navigation.php`. 
 
