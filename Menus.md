@@ -49,7 +49,7 @@ We can then use the menu within our template as follows. You can see this exampl
 {{/if}}
 ```
 
-> Note: Currently the Menu class does not retain custom CSS classes added to menu items from the admin.
+> Note: Custom CSS classes can be added from the admin and will be attached to the menu item as an array under the `classes` property.
 
 ### Modifying menu data
 
