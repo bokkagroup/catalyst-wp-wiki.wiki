@@ -4,7 +4,13 @@ If you've installed using the Catalyst WP CLI, or Composer, than Nucleus will au
 
 ## Features
 
+### Model Service
+
+Each model is instantiated with a service class that provides access to the database and queries for all necessary data on load. For more information see working with [collections](#).
+
 ### ACF Fields
+
+If the model represents a post or page it will automatically have all Advanced Custom Fields data attached to the model itself and be immediately available in our templates. 
 
 ## Creating a model
 
