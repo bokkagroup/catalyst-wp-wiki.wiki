@@ -12,6 +12,22 @@ This class creates a new `Menu` object with 2 properties:
 
 * `wp_menu` The original WP_Term object
 
+Each item in the links array has the following properties: 
+
+* `link` URL for that item
+
+* `title` Menu item label
+
+* `slug` Unique slug value
+
+* `parent` Set to `true` if this menu item has a child submenu
+
+* `child_menu` Nested array of menu items
+
+* `child` Set to `true` if this menu item is part of a submenu
+
+* `classes` An optional array of CSS class names as specified in the admin
+
 ## Usage
 
 The default header model at `models/Header.php` makes use of the menu class and retrieves an instance of the "primary" menu. The only argument it takes is a string specifying the name of the menu as it appears under _Appearance > Menus_. 
@@ -48,8 +64,6 @@ We can then use the menu within our template as follows. You can see this exampl
     {{/with}}
 {{/if}}
 ```
-
-> Note: Custom CSS classes can be added from the admin and will be attached to the menu item as an array under the `classes` property.
 
 ### Modifying menu data
 
