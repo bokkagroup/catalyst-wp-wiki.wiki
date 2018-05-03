@@ -81,3 +81,7 @@ $this->menu->updateMenuItems(function($value, $key) {
     return $value;
 });
 ```
+
+This would add the key of `foo` with a value of `bar` to every item in the menu. 
+
+> Note: This anonymous callback essentially serves as an array_map function, so we must return $value.
