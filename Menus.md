@@ -1,4 +1,16 @@
-The [Atom](#) theme comes with 3 default menus registered, _Primary Nav_, _Auxiliary Nav_, and _Footer Nav_. The settings for these are located in `config/navigation.php`. Additionally [Nucleus](#) provides a base class for accessing and editing menus within our theme. 
+Catalyst WP provides an easy to use interface for creating, editing, and using WordPress menus within our theme by building upon the default menu abilities. 
+
+The [Atom](#) theme comes with 3 default menus registered, _Primary Nav_, _Auxiliary Nav_, and _Footer Nav_. The settings for these are located in `config/navigation.php`. 
+
+## Menu class
+
+[Nucleus](#) provides a base class for accessing and editing menus within our theme, `CatalystWP\Nucleus\models\Menu;`. 
+
+This class creates a new `Menu` object with 2 properties:
+
+* `links` An array of link data with nested child menus. The key value for each item in the array is that menu items nav_menu_item post ID, which we can use to access additional information about that item.
+
+* `wp_menu` The original WP_Term object
 
 ## Usage
 
@@ -39,7 +51,7 @@ We can then use the menu within our template as follows. You can see this exampl
 
 ### Modifying menu data
 
-The `Menu` class provides a `updateMenuItems` method that allows us to iterate over all items in a menu using a callback function. 
+The `Menu` class provides an `updateMenuItems` method that allows us to iterate over all items in a menu using a callback function and avoid the using a custom [walker](https://codex.wordpress.org/Class_Reference/Walker).
 
 ```
 $this->menu->updateMenuItems(function($value, $key) {
