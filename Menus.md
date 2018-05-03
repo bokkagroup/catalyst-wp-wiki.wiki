@@ -1,4 +1,4 @@
-The [Atom](#) theme comes with 3 default menus registered, _Primary Nav_, _Auxiliary Nav_, and _Footer Nav_. The settings for these are located in `config/navigation.php`. Additionally [Nucleus](#) provides a base class for accessing and editing menus within our theme.
+The [Atom](#) theme comes with 3 default menus registered, _Primary Nav_, _Auxiliary Nav_, and _Footer Nav_. The settings for these are located in `config/navigation.php`. Additionally [Nucleus](#) provides a base class for accessing and editing menus within our theme. 
 
 ## Usage
 
@@ -35,4 +35,15 @@ We can then use the menu within our template as follows. You can see this exampl
     </div>
     {{/with}}
 {{/if}}
+```
+
+### Modifying menu data
+
+The `Menu` class provides a `updateMenuItems` method that allows us to iterate over all items in a menu using a callback function. 
+
+```
+$this->menu->updateMenuItems(function($value, $key) {
+    $value['foo'] = 'bar';
+    return $value;
+});
 ```
