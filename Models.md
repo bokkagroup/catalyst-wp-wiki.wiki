@@ -30,6 +30,8 @@ class Book extends \CatalystWP\Nucleus\Model
 }
 ```
 
+When a model is instantiated we pass in a parameter called `$data`, which is the original WordPress post object, if available. 
+
 ## Single Models
 
 ## Collections
