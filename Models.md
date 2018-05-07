@@ -34,9 +34,13 @@ When a model is instantiated we pass in a parameter called `$data`, which is the
 
 ## Single Models
 
+Model names names should always be **singular**, Nucleus will take care of pluralization. 
+
 ## Collections
 
-Looking at the previous book example, if we wanted to create a new post type for books we would add the public property `$resource` to the model: 
+Collections represent a group of individual instances, typically displayed as excerpts on an archive page. 
+
+Looking at the previous book example, if we wanted to create a new [custom post type](https://codex.wordpress.org/Post_Types), for books we would add the public property `$resource` to the model: 
 
 ```
 <?php
