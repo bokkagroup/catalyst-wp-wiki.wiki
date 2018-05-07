@@ -12,7 +12,11 @@ Each model is instantiated with a service class that provides access to the data
 
 If the model represents a post or page it will automatically have all Advanced Custom Fields data attached to the model itself and be immediately available in our templates. 
 
-## Creating a model
+## Creating models
+
+Model names names should always be **singular**, Nucleus will take care of pluralization. 
+
+### Single Models
 
 To create a new model called `Book` in a child theme: 
 
@@ -30,13 +34,11 @@ class Book extends \CatalystWP\Nucleus\Model
 }
 ```
 
-When a model is instantiated we pass in a parameter called `$data`, which is the original WordPress post object, if available. 
+> Note: When a model is instantiated we pass in a parameter called `$data`, which is the original WordPress post object, if available. 
 
-## Single Models
+Any properties set on this model will be passed to the [controller](#) and made available in our [view](#). 
 
-Model names names should always be **singular**, Nucleus will take care of pluralization. 
-
-## Collections
+### Collections
 
 Collections represent a group of individual instances, typically displayed as excerpts on an archive page. 
 
@@ -70,7 +72,7 @@ class Book extends \CatalystWP\Nucleus\Model
 }
 ```
 
-### Resource options
+#### Resource options
 
 `labels` 
 
@@ -86,7 +88,11 @@ When registering a model as a collection Nucleus uses a service to query the nec
 
 ## Nucleus Base Models
 
+Several base models are available to provide an interface for common WordPress related functions. 
+
 ### Menu
+
+See the [wiki page](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Menus) for more information.
 
 ### Image
 
