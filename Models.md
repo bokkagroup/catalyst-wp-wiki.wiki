@@ -14,7 +14,7 @@ If the model represents a post or page it will automatically have all Advanced C
 
 ## Creating models
 
-Model names names should always be **singular**, Nucleus will take care of pluralization. 
+Model names should always be **singular**, Nucleus will take care of pluralization. 
 
 ### Single Models
 
