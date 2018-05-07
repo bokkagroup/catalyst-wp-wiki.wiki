@@ -40,7 +40,7 @@ Model names names should always be **singular**, Nucleus will take care of plura
 
 Collections represent a group of individual instances, typically displayed as excerpts on an archive page. 
 
-Looking at the previous book example, if we wanted to create a new [custom post type](https://codex.wordpress.org/Post_Types), for books we would add the public property `$resource` to the model: 
+Looking at the previous book example, if we wanted to create a new [custom post type](https://codex.wordpress.org/Post_Types) for books, we would add the public property `$resource` to the model: 
 
 ```
 <?php
@@ -72,11 +72,17 @@ class Book extends \CatalystWP\Nucleus\Model
 
 ### Resource options
 
-`labels`
+`labels` 
+
+Leave this option empty and Nucleus will use the singular model name to automatically generate all of the necessary singular and plural [label](https://codex.wordpress.org/Function_Reference/register_post_type#labels) values. You can also pass an array of custom label values to override defaults. 
 
 `options`
 
+Accepts an array of options used to [register the custom post type](https://codex.wordpress.org/Function_Reference/register_post_type) for a collection. 
+
 `queryArgs`
+
+When registering a model as a collection Nucleus uses a service to query the necessary data for each post and page. This option allows for additional arguments to be passed to the `WP_Query` class, such as changing `posts_per_page` or setting custom category filters. You can pass the same arguments to this as you would the [WP_Query](https://codex.wordpress.org/Class_Reference/WP_Query) class. 
 
 ## Nucleus Base Models
 
@@ -89,5 +95,3 @@ class Book extends \CatalystWP\Nucleus\Model
 ### Header
 
 ### Footer
-
-## Examples
