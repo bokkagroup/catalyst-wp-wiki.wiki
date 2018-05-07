@@ -1,6 +1,6 @@
 Catalyst WP is set up to allow us to build templates with [Handlebars](http://handlebarsjs.com/). If you're not already familiar with Handlebars, we recommend checking out the website to learn the basics and explore more in-depth documentation. Below are few things to keep in mind while working with templates and Handlebars within the Catalyst WP ecosystem.
 
-* Handlebars templates are logicless. This helps to enforce **separation of concerns**, requiring you to restrict logic to your models and use templates only to control the presentation. The result is templates that are cleaner and easier to read.
+* Handlebars templates are logicless. This helps to enforce **separation of concerns**, requiring you to restrict logic to your [models](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Models) and use templates only to control the presentation. The result is templates that are cleaner and easier to read.
 
 * Handlebars HTML-escapes values returned by an `{{expression}}`. To avoid HTML-escaping, use the "triple-stash", `{{{`. This will likely come in handy for rich text or WYSIWYGs such as `{{{post_content}}}`.
 
