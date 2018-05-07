@@ -13,3 +13,4 @@ Here you will find everything you need to know about building WordPress sites us
         * [Atomic Design](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Atomic-Design)
         * [Handlebars](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Handlebars)
     * [Nucleus](#)
+        * [Models](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Models) 
