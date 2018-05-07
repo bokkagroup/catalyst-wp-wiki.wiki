@@ -86,18 +86,55 @@ Accepts an array of options used to [register the custom post type](https://code
 
 When registering a model as a collection Nucleus uses a service to query the necessary data for each post and page. This option allows for additional arguments to be passed to the `WP_Query` class, such as changing `posts_per_page` or setting custom category filters. You can pass the same arguments to this as you would the [WP_Query](https://codex.wordpress.org/Class_Reference/WP_Query) class. 
 
+#### Allowable properties
+
+The `$allowed` property defines which properties of the model we want to make available in our template by filtering out those we don't commonly use in the front-end, such as `guid` or `ping_status`. 
+
+Omitting this option will result in the model containing all default `WP_Post` object properties, in addition to ACF or other custom properties. 
+
 ## Nucleus Base Models
 
 Several base models are available to provide an interface for common WordPress related functions. 
 
 ### Menu
 
-See the [wiki page](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Menus) for more information.
+See the [menus wiki page](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Menus) for more information.
 
 ### Image
 
+We frequently need to get an image source, or multiple sources, from an attachment ID. To create a new Image object: 
+
+For example, we could set the featured image for a model like so: 
+
+```
+<?php
+
+namespace CatalystWP\AtomChild\models;
+
+class Book extends \CatalystWP\Nucleus\Model
+{
+    public function initialize($data = array())
+    {
+        $this->setCoverImage();
+    }
+
+    public function setCoverImage()
+    {
+        if (isset($this->cover_image_id)) {
+            $this->cover_image = new Image($this->cover_image_id);
+        }
+    }
+}
+```
+
 ## Atom Base Models
+
+The Atom theme includes models for common layout elements, such as a site header and footer. 
 
 ### Header
 
+The `Header` model by default has 2 properties, `menu` and `logo`. 
+
 ### Footer
+
+The `Footer` model by default has 3 properties, `menu`, `year`, and `options`. 
