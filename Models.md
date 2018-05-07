@@ -1,4 +1,4 @@
-[Nucleus](#) provides an [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) type approach to development and models allow us to organize data and logic in a single location. 
+[Nucleus](#) provides an [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) type approach to development, and models allow us to organize logic in a single location for improved maintainability and re-use. 
 
 If you've installed using the Catalyst WP CLI, or Composer, Nucleus will autoload all models from the Atom parent, and any child, themes `models/` directory. 
 
