@@ -10,4 +10,6 @@ Here you will find everything you need to know about building WordPress sites us
         * [CSS Tools & Standards](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/CSS-Tools-and-Standards)
         * [Gulp](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Gulp)
         * [Menus](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Menus)
+        * [Atomic Design](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Atomic-Design)
+        * [Handlebars](https://github.com/bokkagroup/catalyst-wp-wiki/wiki/Handlebars)
     * [Nucleus](#)
